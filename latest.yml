@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: MTPCloudClient-Setup-1.0.0.exe
+    sha512: DwcISyEopIzYj2kN6ZGRNplriWuw5avHI0ArMyXaxF8u/9KoKsZGg+ywk8rUlT3rL0U/SDeKaPzx5MDLy1t12Q==
+    size: 126301302
+path: MTPCloudClient-Setup-1.0.0.exe
+sha512: DwcISyEopIzYj2kN6ZGRNplriWuw5avHI0ArMyXaxF8u/9KoKsZGg+ywk8rUlT3rL0U/SDeKaPzx5MDLy1t12Q==
+releaseDate: '2026-02-03T09:22:12.957Z'
